@@ -1,0 +1,14 @@
+{
+  "name": "saucedemo-playwright-qa",
+  "version": "1.0.0",
+  "description": "Projeto base de automacao de testes com Playwright no SauceDemo - Disciplina QA e Etica Profissional",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:report": "npx playwright show-report"
+  },
+  "author": "Gabriel Alves de Souza",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
